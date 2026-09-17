@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caza 技术支持</title>
+  <meta name="description" content="Caza iOS 摄影 App 技术支持页面。">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --paper: #ffffff;
+      --text: #1d2733;
+      --muted: #5f6c7b;
+      --line: #dfe5ec;
+      --accent: #1b6ef3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 44px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 5vw, 44px);
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 20px;
+      line-height: 1.4;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .updated {
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+
+    .summary {
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfe;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: min(100% - 24px, 860px);
+        margin: 18px auto;
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Caza 技术支持</h1>
+    <p class="updated">最后更新：2026 年 9 月 17 日</p>
+
+    <section class="summary" aria-label="技术支持摘要">
+      <p>Caza 是一款模拟真实相机体验并内置多种滤镜的 iOS 摄影 App。如在使用过程中遇到问题，欢迎通过电子邮件联系我们。</p>
+    </section>
+
+    <h2>联系我们</h2>
+    <p>技术支持邮箱：<a href="mailto:3033802@qq.com">3033802@qq.com</a></p>
+    <p>请在邮件中尽量说明你遇到的问题、使用的设备型号、iOS 系统版本以及 Caza 的 App 版本，以便我们更快定位问题。</p>
+
+    <h2>常见问题</h2>
+    <ul>
+      <li>如果无法使用相机，请前往 iOS「设置」中确认 Caza 已获得相机权限。</li>
+      <li>如果无法导入或保存照片，请确认 Caza 已获得照片访问权限。</li>
+      <li>如果滤镜处理或保存失败，请尝试关闭 App 后重新打开，并确认设备有足够的存储空间。</li>
+    </ul>
+
+    <h2>隐私说明</h2>
+    <p>Caza 的照片拍摄、导入、滤镜处理和保存均在设备本地完成。当前版本无账号、无广告、无社交功能，也不会追踪用户。</p>
+  </main>
+</body>
+</html>
